@@ -1,0 +1,132 @@
+2026-05-14 22:58:01.025 +03:00 [INF] Test suite execution started at "2026-05-14T22:58:01.0252161+03:00"
+2026-05-14 22:58:01.065 +03:00 [INF] Scenario started: Change language
+2026-05-14 22:58:01.067 +03:00 [DBG] Creating Chrome WebDriver instance
+2026-05-14 22:58:02.246 +03:00 [INF] Chrome WebDriver started
+2026-05-14 22:58:02.256 +03:00 [INF] Opening EHU homepage
+2026-05-14 22:58:02.257 +03:00 [DBG] Navigating to https://en.ehu.lt/
+2026-05-14 22:58:05.706 +03:00 [INF] Changing EHU website language to lt
+2026-05-14 22:58:05.706 +03:00 [DBG] Navigating to https://lt.ehuniversity.lt/
+2026-05-14 22:58:08.351 +03:00 [INF] Scenario passed: Change language. Duration: "00:00:07.2851563"
+2026-05-14 22:58:08.353 +03:00 [DBG] Closing Chrome WebDriver instance
+2026-05-14 22:58:08.513 +03:00 [INF] Chrome WebDriver closed
+2026-05-14 22:58:08.532 +03:00 [INF] Scenario started: Open About page
+2026-05-14 22:58:08.533 +03:00 [DBG] Creating Chrome WebDriver instance
+2026-05-14 22:58:09.666 +03:00 [INF] Chrome WebDriver started
+2026-05-14 22:58:09.667 +03:00 [INF] Opening EHU homepage
+2026-05-14 22:58:09.667 +03:00 [DBG] Navigating to https://en.ehu.lt/
+2026-05-14 22:58:12.964 +03:00 [INF] Opening About page
+2026-05-14 22:58:12.964 +03:00 [DBG] Navigating to https://en.ehu.lt/about/
+2026-05-14 22:58:14.236 +03:00 [INF] Scenario passed: Open About page. Duration: "00:00:05.7036186"
+2026-05-14 22:58:14.236 +03:00 [DBG] Closing Chrome WebDriver instance
+2026-05-14 22:58:14.402 +03:00 [INF] Chrome WebDriver closed
+2026-05-14 22:58:14.404 +03:00 [INF] Scenario started: Open contacts
+2026-05-14 22:58:14.404 +03:00 [DBG] Creating Chrome WebDriver instance
+2026-05-14 22:58:15.529 +03:00 [INF] Chrome WebDriver started
+2026-05-14 22:58:15.529 +03:00 [INF] Opening EHU homepage
+2026-05-14 22:58:15.529 +03:00 [DBG] Navigating to https://en.ehu.lt/
+2026-05-14 22:58:18.956 +03:00 [INF] Opening Contacts page
+2026-05-14 22:58:18.956 +03:00 [DBG] Navigating to https://en.ehu.lt/contacts/
+2026-05-14 22:58:20.397 +03:00 [INF] Scenario passed: Open contacts. Duration: "00:00:05.9927394"
+2026-05-14 22:58:20.397 +03:00 [DBG] Closing Chrome WebDriver instance
+2026-05-14 22:58:20.541 +03:00 [INF] Chrome WebDriver closed
+2026-05-14 22:58:20.543 +03:00 [INF] Scenario started: Search
+2026-05-14 22:58:20.543 +03:00 [DBG] Creating Chrome WebDriver instance
+2026-05-14 22:58:21.682 +03:00 [INF] Chrome WebDriver started
+2026-05-14 22:58:21.683 +03:00 [INF] Opening EHU homepage
+2026-05-14 22:58:21.683 +03:00 [DBG] Navigating to https://en.ehu.lt/
+2026-05-14 22:58:24.986 +03:00 [INF] Searching EHU website for study programs
+2026-05-14 22:58:24.987 +03:00 [DBG] Navigating to https://en.ehuniversity.lt/?s=study%20programs
+2026-05-14 22:58:26.592 +03:00 [INF] Scenario passed: Search. Duration: "00:00:06.0491488"
+2026-05-14 22:58:26.592 +03:00 [DBG] Closing Chrome WebDriver instance
+2026-05-14 22:58:26.737 +03:00 [INF] Chrome WebDriver closed
+2026-05-14 22:58:26.747 +03:00 [INF] Test suite execution finished at "2026-05-14T22:58:26.7474961+03:00"
+2026-05-14 22:58:30.651 +03:00 [INF] HTML report generated: C:\Users\George\Documents\AutoTesting\LoggingReporting\EHU.LoggingReporting.Tests\TestResults\Reports\EHU_Test_Report_20260514_225800.html
+2026-05-14 22:58:30.651 +03:00 [INF] Closing logger
+2026-05-14 22:59:47.605 +03:00 [INF] Test suite execution started at "2026-05-14T22:59:47.6051522+03:00"
+2026-05-14 22:59:47.644 +03:00 [INF] Scenario started: Change language
+2026-05-14 22:59:47.646 +03:00 [DBG] Creating Chrome WebDriver instance
+2026-05-14 22:59:48.745 +03:00 [INF] Chrome WebDriver started
+2026-05-14 22:59:48.765 +03:00 [INF] Opening EHU homepage
+2026-05-14 22:59:48.766 +03:00 [DBG] Navigating to https://en.ehu.lt/
+2026-05-14 22:59:51.879 +03:00 [INF] Changing EHU website language to lt
+2026-05-14 22:59:51.879 +03:00 [DBG] Navigating to https://lt.ehuniversity.lt/
+2026-05-14 22:59:54.406 +03:00 [INF] Scenario passed: Change language. Duration: "00:00:06.7617059"
+2026-05-14 22:59:54.410 +03:00 [DBG] Closing Chrome WebDriver instance
+2026-05-14 22:59:54.545 +03:00 [INF] Chrome WebDriver closed
+2026-05-14 22:59:54.554 +03:00 [INF] Scenario started: Open About page
+2026-05-14 22:59:54.554 +03:00 [DBG] Creating Chrome WebDriver instance
+2026-05-14 22:59:55.621 +03:00 [INF] Chrome WebDriver started
+2026-05-14 22:59:55.622 +03:00 [INF] Opening EHU homepage
+2026-05-14 22:59:55.622 +03:00 [DBG] Navigating to https://en.ehu.lt/
+2026-05-14 22:59:58.841 +03:00 [INF] Opening About page
+2026-05-14 22:59:58.841 +03:00 [DBG] Navigating to https://en.ehu.lt/about/
+2026-05-14 23:00:00.156 +03:00 [INF] Scenario passed: Open About page. Duration: "00:00:05.6023350"
+2026-05-14 23:00:00.156 +03:00 [DBG] Closing Chrome WebDriver instance
+2026-05-14 23:00:00.274 +03:00 [INF] Chrome WebDriver closed
+2026-05-14 23:00:00.275 +03:00 [INF] Scenario started: Open contacts
+2026-05-14 23:00:00.275 +03:00 [DBG] Creating Chrome WebDriver instance
+2026-05-14 23:00:01.324 +03:00 [INF] Chrome WebDriver started
+2026-05-14 23:00:01.324 +03:00 [INF] Opening EHU homepage
+2026-05-14 23:00:01.324 +03:00 [DBG] Navigating to https://en.ehu.lt/
+2026-05-14 23:00:04.394 +03:00 [INF] Opening Contacts page
+2026-05-14 23:00:04.394 +03:00 [DBG] Navigating to https://en.ehu.lt/contacts/
+2026-05-14 23:00:05.876 +03:00 [INF] Scenario passed: Open contacts. Duration: "00:00:05.6007505"
+2026-05-14 23:00:05.876 +03:00 [DBG] Closing Chrome WebDriver instance
+2026-05-14 23:00:06.011 +03:00 [INF] Chrome WebDriver closed
+2026-05-14 23:00:06.013 +03:00 [INF] Scenario started: Search
+2026-05-14 23:00:06.013 +03:00 [DBG] Creating Chrome WebDriver instance
+2026-05-14 23:00:07.062 +03:00 [INF] Chrome WebDriver started
+2026-05-14 23:00:07.063 +03:00 [INF] Opening EHU homepage
+2026-05-14 23:00:07.063 +03:00 [DBG] Navigating to https://en.ehu.lt/
+2026-05-14 23:00:10.389 +03:00 [INF] Searching EHU website for study programs
+2026-05-14 23:00:10.390 +03:00 [DBG] Navigating to https://en.ehuniversity.lt/?s=study%20programs
+2026-05-14 23:00:12.075 +03:00 [INF] Scenario passed: Search. Duration: "00:00:06.0627905"
+2026-05-14 23:00:12.076 +03:00 [DBG] Closing Chrome WebDriver instance
+2026-05-14 23:00:12.188 +03:00 [INF] Chrome WebDriver closed
+2026-05-14 23:00:12.196 +03:00 [INF] Test suite execution finished at "2026-05-14T23:00:12.1967736+03:00"
+2026-05-14 23:00:14.319 +03:00 [INF] HTML report generated: C:\Users\George\Documents\AutoTesting\LoggingReporting\EHU.LoggingReporting.Tests\TestResults\Reports\EHU_Test_Report_20260514_225947.html
+2026-05-14 23:00:14.319 +03:00 [INF] Closing logger
+2026-05-14 23:01:48.766 +03:00 [INF] Test suite execution started at "2026-05-14T23:01:48.7653939+03:00"
+2026-05-14 23:01:48.805 +03:00 [INF] Scenario started: Change language
+2026-05-14 23:01:48.806 +03:00 [DBG] Creating Chrome WebDriver instance
+2026-05-14 23:01:49.965 +03:00 [INF] Chrome WebDriver started
+2026-05-14 23:01:49.975 +03:00 [INF] Opening EHU homepage
+2026-05-14 23:01:49.975 +03:00 [DBG] Navigating to https://en.ehu.lt/
+2026-05-14 23:01:53.332 +03:00 [INF] Changing EHU website language to lt
+2026-05-14 23:01:53.332 +03:00 [DBG] Navigating to https://lt.ehuniversity.lt/
+2026-05-14 23:01:56.227 +03:00 [INF] Scenario passed: Change language. Duration: "00:00:07.4224828"
+2026-05-14 23:01:56.229 +03:00 [DBG] Closing Chrome WebDriver instance
+2026-05-14 23:01:56.388 +03:00 [INF] Chrome WebDriver closed
+2026-05-14 23:01:56.404 +03:00 [INF] Scenario started: Open About page
+2026-05-14 23:01:56.404 +03:00 [DBG] Creating Chrome WebDriver instance
+2026-05-14 23:01:57.479 +03:00 [INF] Chrome WebDriver started
+2026-05-14 23:01:57.480 +03:00 [INF] Opening EHU homepage
+2026-05-14 23:01:57.480 +03:00 [DBG] Navigating to https://en.ehu.lt/
+2026-05-14 23:02:00.811 +03:00 [INF] Opening About page
+2026-05-14 23:02:00.811 +03:00 [DBG] Navigating to https://en.ehu.lt/about/
+2026-05-14 23:02:02.029 +03:00 [INF] Scenario passed: Open About page. Duration: "00:00:05.6246666"
+2026-05-14 23:02:02.029 +03:00 [DBG] Closing Chrome WebDriver instance
+2026-05-14 23:02:02.186 +03:00 [INF] Chrome WebDriver closed
+2026-05-14 23:02:02.188 +03:00 [INF] Scenario started: Open contacts
+2026-05-14 23:02:02.188 +03:00 [DBG] Creating Chrome WebDriver instance
+2026-05-14 23:02:03.316 +03:00 [INF] Chrome WebDriver started
+2026-05-14 23:02:03.316 +03:00 [INF] Opening EHU homepage
+2026-05-14 23:02:03.316 +03:00 [DBG] Navigating to https://en.ehu.lt/
+2026-05-14 23:02:06.487 +03:00 [INF] Opening Contacts page
+2026-05-14 23:02:06.487 +03:00 [DBG] Navigating to https://en.ehu.lt/contacts/
+2026-05-14 23:02:08.264 +03:00 [INF] Scenario passed: Open contacts. Duration: "00:00:06.0754696"
+2026-05-14 23:02:08.264 +03:00 [DBG] Closing Chrome WebDriver instance
+2026-05-14 23:02:08.426 +03:00 [INF] Chrome WebDriver closed
+2026-05-14 23:02:08.427 +03:00 [INF] Scenario started: Search
+2026-05-14 23:02:08.427 +03:00 [DBG] Creating Chrome WebDriver instance
+2026-05-14 23:02:09.548 +03:00 [INF] Chrome WebDriver started
+2026-05-14 23:02:09.548 +03:00 [INF] Opening EHU homepage
+2026-05-14 23:02:09.548 +03:00 [DBG] Navigating to https://en.ehu.lt/
+2026-05-14 23:02:12.935 +03:00 [INF] Searching EHU website for study programs
+2026-05-14 23:02:12.936 +03:00 [DBG] Navigating to https://en.ehuniversity.lt/?s=study%20programs
+2026-05-14 23:02:14.638 +03:00 [INF] Scenario passed: Search. Duration: "00:00:06.2103964"
+2026-05-14 23:02:14.638 +03:00 [DBG] Closing Chrome WebDriver instance
+2026-05-14 23:02:14.791 +03:00 [INF] Chrome WebDriver closed
+2026-05-14 23:02:14.799 +03:00 [INF] Test suite execution finished at "2026-05-14T23:02:14.7999573+03:00"
+2026-05-14 23:02:20.441 +03:00 [INF] HTML report generated: C:\Users\George\Documents\AutoTesting\LoggingReporting\EHU.LoggingReporting.Tests\TestResults\Reports\EHU_Test_Report_20260514_230148.html
+2026-05-14 23:02:20.442 +03:00 [INF] Closing logger
